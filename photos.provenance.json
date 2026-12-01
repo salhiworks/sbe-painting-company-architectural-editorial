@@ -1,0 +1,346 @@
+{
+  "about": "Provenance of every bundled photograph (Phase 07B): real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/painting-company-architectural-editorial-stock/ folder; sha256 identifies each. Retouching is non-generative only (a light blur over a small brand mark or label). No photograph here is AI-generated.",
+  "recordedAt": "2026-11-26",
+  "originals": [
+    {
+      "master": "pexels-16641362.jpg",
+      "source": "pexels",
+      "pexelsId": 16641362,
+      "page": "https://www.pexels.com/photo/empty-room-in-house-16641362/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16641362/pexels-photo-16641362.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4000,
+      "height": 2668,
+      "sha256": "62aa1704245065a294232dcf41a23e559bac26256700f77096dff47c66f985ea",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-room",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 4000,
+            "height": 2250
+          },
+          "retouch": [],
+          "alt": "An empty dining room with sage-green walls above white panelling, a white coffered ceiling and three tall windows."
+        },
+        {
+          "id": "hero-room-43",
+          "crop": {
+            "left": 500,
+            "top": 0,
+            "width": 3000,
+            "height": 2250
+          },
+          "retouch": [],
+          "alt": "An empty dining room with sage-green walls above white panelling, a white coffered ceiling and three tall windows."
+        },
+        {
+          "id": "room-dining",
+          "crop": null,
+          "retouch": [],
+          "alt": "Sage-green walls above white wall panelling and a white door casing, under two woven pendant lights."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16641359.jpg",
+      "source": "pexels",
+      "pexelsId": 16641359,
+      "page": "https://www.pexels.com/photo/an-empty-room-in-a-modern-house-16641359/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16641359/pexels-photo-16641359.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4000,
+      "height": 2668,
+      "sha256": "eb3cc98f27a2da2d402410f13158275dd7a9111eef0ca1b067c1ad6a95c52fa4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "room-front",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bright empty room in the same house, with white walls, a tray ceiling and windows on two sides."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8031951.jpg",
+      "source": "pexels",
+      "pexelsId": 8031951,
+      "page": "https://www.pexels.com/photo/an-empty-living-room-in-a-white-and-gray-theme-8031951/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8031951/pexels-photo-8031951.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "5bfdd5f3f73d1da1239f9959deb6dfa0a29c6ff3ee567e7fd328558bcce07a10",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-interior",
+          "crop": {
+            "left": 304,
+            "top": 0,
+            "width": 4864,
+            "height": 3648
+          },
+          "retouch": [],
+          "alt": "A living room with pale grey walls, white wainscot panelling, a crown moulding and a white front door."
+        }
+      ]
+    },
+    {
+      "master": "pexels-19085454.jpg",
+      "source": "pexels",
+      "pexelsId": 19085454,
+      "page": "https://www.pexels.com/photo/townhouse-entrance-door-with-potted-plants-in-front-19085454/",
+      "photographer": "Jilly Noble",
+      "photographerProfile": "https://www.pexels.com/@jillyjillystudio/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/19085454/pexels-photo-19085454.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5870,
+      "height": 7826,
+      "sha256": "63e3c42dff7a950f8f2a5e1af014dabf611216033f956bf480b11644db7f0708",
+      "generated": false,
+      "uses": [
+        {
+          "id": "service-exterior",
+          "crop": {
+            "left": 0,
+            "top": 2338,
+            "width": 5870,
+            "height": 4402
+          },
+          "retouch": [],
+          "alt": "A pink-rendered townhouse front with a dark green panelled door in a white stone surround, between two clipped bay trees."
+        },
+        {
+          "id": "townhouse-front",
+          "crop": null,
+          "retouch": [],
+          "alt": "A pink-rendered townhouse with white sash windows and a dark green front door between two clipped bay trees."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7746034.jpg",
+      "source": "pexels",
+      "pexelsId": 7746034,
+      "page": "https://www.pexels.com/photo/an-interior-of-a-home-7746034/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7746034/pexels-photo-7746034.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7192,
+      "height": 4772,
+      "sha256": "638806eec4356f4fc4f8189ab8be91f271583ada67f5872bae26f1217a918df5",
+      "generated": false,
+      "uses": [
+        {
+          "id": "kitchen-cabinets",
+          "crop": {
+            "left": 2664,
+            "top": 2380,
+            "width": 1095,
+            "height": 821
+          },
+          "retouch": [
+            {
+              "left": 2795,
+              "top": 2462,
+              "width": 100,
+              "height": 46,
+              "blur": 6,
+              "why": "a small appliance brand mark"
+            }
+          ],
+          "alt": "Green raised-panel kitchen cabinets with brass handles under a wooden worktop and painted timber boarding."
+        }
+      ]
+    },
+    {
+      "master": "pexels-2813132.jpg",
+      "source": "pexels",
+      "pexelsId": 2813132,
+      "page": "https://www.pexels.com/photo/building-interior-photography-2813132/",
+      "photographer": "Wendy Wei",
+      "photographerProfile": "https://www.pexels.com/@wendywei/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/2813132/pexels-photo-2813132.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 4104,
+      "height": 2736,
+      "sha256": "69634972681c49ad566a9c4b7582574e47bd2a4029658b83b1e86f1bb35ead65",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cafe-green",
+          "crop": {
+            "left": 1380,
+            "top": 650,
+            "width": 1400,
+            "height": 1050
+          },
+          "retouch": [],
+          "alt": "An empty café with deep green walls, a black and white tiled floor and brass pendant lights."
+        }
+      ]
+    },
+    {
+      "master": "pexels-29627528.jpg",
+      "source": "pexels",
+      "pexelsId": 29627528,
+      "page": "https://www.pexels.com/photo/minimalist-arch-in-studio-with-textured-walls-29627528/",
+      "photographer": "Pavel Morillo",
+      "photographerProfile": "https://www.pexels.com/@thisispav/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/29627528/pexels-photo-29627528.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 1824,
+      "height": 2736,
+      "sha256": "b8a4bbad7c2458f19a09a8a78d72af6425cdd1177628b6a5d1b5df4da07ad01a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "limewash-arch",
+          "crop": null,
+          "retouch": [],
+          "alt": "A softly textured, warm plaster wall under a deep arch, with a white plinth and a vase of dried grasses."
+        },
+        {
+          "id": "limewash-texture",
+          "crop": {
+            "left": 0,
+            "top": 760,
+            "width": 1824,
+            "height": 1368
+          },
+          "retouch": [],
+          "alt": "Warm, cloudy plaster texture on a curved wall in soft daylight."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4792532.jpg",
+      "source": "pexels",
+      "pexelsId": 4792532,
+      "page": "https://www.pexels.com/photo/faceless-man-unwrapping-scotch-tape-during-renovation-process-at-home-4792532/",
+      "photographer": "Anete Lusina",
+      "photographerProfile": "https://www.pexels.com/@anete-lusina/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4792532/pexels-photo-4792532.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6016,
+      "height": 4016,
+      "sha256": "9dec453022ffc433a190ddfba28318aa58750a4de569b679a05ed65ad36dd1be",
+      "generated": false,
+      "uses": [
+        {
+          "id": "surface-preparation",
+          "crop": {
+            "left": 330,
+            "top": 0,
+            "width": 5355,
+            "height": 4016
+          },
+          "retouch": [
+            {
+              "left": 1735,
+              "top": 2007,
+              "width": 800,
+              "height": 670,
+              "blur": 14,
+              "why": "the printed label of a paint tin"
+            }
+          ],
+          "alt": "Hands pulling masking tape from a roll beside an opened paint tin and two brushes on a wooden floor."
+        }
+      ]
+    },
+    {
+      "master": "pexels-35419454.jpg",
+      "source": "pexels",
+      "pexelsId": 35419454,
+      "page": "https://www.pexels.com/photo/modern-dining-room-with-natural-light-and-green-walls-35419454/",
+      "photographer": "Peter Vang",
+      "photographerProfile": "https://www.pexels.com/@peter-vang-2157328093/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/35419454/pexels-photo-35419454.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 7680,
+      "height": 4320,
+      "sha256": "5ff796a51019c65f653ca7a5465f6ccbc9e6e10c3e95c92933f3e3d4741335d9",
+      "generated": false,
+      "uses": [
+        {
+          "id": "dining-green",
+          "crop": null,
+          "retouch": [],
+          "alt": "A dining room with mid-green painted walls, white trim and a wooden table lit by a large window."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4968683.jpg",
+      "source": "pexels",
+      "pexelsId": 4968683,
+      "page": "https://www.pexels.com/photo/close-up-of-samples-on-table-4968683/",
+      "photographer": "kaboompics",
+      "photographerProfile": "https://www.pexels.com/@karola-g/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4968683/pexels-photo-4968683.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 5410,
+      "height": 3607,
+      "sha256": "0f2dffa25c2da7771f9ceb89f8ee1343baee5c34a06cd656edd0e68e98a6bfee",
+      "generated": false,
+      "uses": [
+        {
+          "id": "colour-cards",
+          "crop": null,
+          "retouch": [],
+          "alt": "Paint and fabric samples in linen, grey, pale blue and navy laid out on a marble table."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18729426.jpg",
+      "source": "pexels",
+      "pexelsId": 18729426,
+      "page": "https://www.pexels.com/photo/colorful-houses-in-notting-hill-london-england-uk-18729426/",
+      "photographer": "AXP Photography",
+      "photographerProfile": "https://www.pexels.com/@axp-photography-500641970/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18729426/pexels-photo-18729426.jpeg",
+      "downloadedAt": "2026-11-26",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "132319fb791002f56ba5c738b2990c809e77bfeace50f7b52f7344f379056d17",
+      "generated": false,
+      "uses": [
+        {
+          "id": "terraced-street",
+          "crop": {
+            "left": 0,
+            "top": 400,
+            "width": 5400,
+            "height": 2314
+          },
+          "retouch": [],
+          "alt": "The upper floors of a row of painted Victorian terraced houses in pink, cream and white under a clear sky."
+        }
+      ]
+    }
+  ]
+}
